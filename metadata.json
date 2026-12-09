@@ -1,0 +1,6 @@
+{
+  "name": "The Walnut Harvest",
+  "description": "Artisanal single-origin dry fruits, heritage gift boxes, shopping cart, and seamless payment gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
